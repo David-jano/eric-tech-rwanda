@@ -86,25 +86,25 @@ const teamMembers = [
   },
   {
     id: 3,
-    name: "ISHIMWE Claude",
-    role: "Technicien",
+    name: "MUTONI Sandrine",
+    role: "Workshop Manager",
     description:
-      "+3 years in electronics retail. Expert in matching customers with perfect tech solutions. Builds lasting relationships with clients.",
-    imagePath: "/profiles/1.png",
+      "+3 years in Software development. Expert in matching customers with perfect tech solutions. Builds lasting relationships with clients.",
+    imagePath: "/profiles/sandrine.jpeg",
     social: [
       {
         platform: "linkedin",
-        url: "https://mail.google.com/mail/u/0/#search/claudetech107%40gmail.com",
+        url: "https://mail.google.com/mail/u/0/#search/claudetech07%40gmail.com",
         color: "#0077B5",
       },
       {
         platform: "tiktok",
-        url: "https://www.tiktok.com/@claudetech107",
+        url: "https://www.tiktok.com/@claudetech07",
         color: "#0077B5",
       },
       {
         platform: "whatsapp",
-        url: "https://wa.me/250780002090",
+        url: "https://wa.me/250794509288",
         color: "#25D366",
       },
     ],
