@@ -86,7 +86,7 @@ const teamMembers = [
   },
   {
     id: 3,
-    name: "MUTONI Sandrine",
+    name: "UMUTONI Sandrine",
     role: "Workshop Manager",
     description:
       "+3 years in Software development. Expert in matching customers with perfect tech solutions. Builds lasting relationships with clients.",
