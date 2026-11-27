@@ -65,7 +65,7 @@ const teamMembers = [
     role: "Head of Technology",
     description:
       "IPRC graduate with expertise in AI and hardware integration. Leads our product evaluation and tech innovation initiatives.",
-    imagePath: "/profiles/2.png",
+    imagePath: "/profiles/jano.jpg",
     social: [
       {
         platform: "linkedin",
